@@ -4,9 +4,13 @@ Elemental Type is a WebGL2 particle engine that builds a word out of a material:
 
 It runs in the browser with plain HTML, CSS and JavaScript. There is no build step and nothing to install.
 
+**[▶ Try it live](https://wonjyou.github.io/elemental-type/)**
+
+[![The word Fire built out of glowing ember particles, with the material picker below](screenshot.png)](https://wonjyou.github.io/elemental-type/)
+
 ## Running it
 
-Serve the folder over HTTP and open it in a browser:
+The live version is at **https://wonjyou.github.io/elemental-type/**. To run it locally, serve the folder over HTTP and open it in a browser:
 
 ```bash
 python3 -m http.server 5178
@@ -67,6 +71,7 @@ The particle count scales with the window size, from 14,000 to 42,000.
 | `index.html` | Page markup and the control panel |
 | `style.css` | Panel, font menu and layout styles, including the phone layout |
 | `main.js` | Material definitions, shaders, simulation, rendering, font loading and UI |
+| `screenshot.png` | Screenshot for this README |
 
 ## Customising
 
